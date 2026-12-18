@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Create a personalized ballet practice routine">
+    <title>Ballet Practice Planner</title>
+    <link rel="stylesheet" href="css/app.css">
+    <script src="js/app.js" defer></script>
+</head>
+<body>
+    <header class="app-header">
+        <nav class="app-nav" aria-label="Main navigation">
+            <a class="brand" href="app.html">Practice Planner</a>
+            <div class="nav-links">
+                <a href="index.html">Résumé</a>
+                <a href="fromscratch.html">Ballet Page</a>
+            </div>
+        </nav>
+        <div class="header-copy">
+            <p class="eyebrow">AI-assisted web app</p>
+            <h1>Build your ballet practice.</h1>
+            <p>Choose your goals and get a balanced, timed routine made for your session.</p>
+        </div>
+    </header>
+
+    <main class="planner-shell">
+        <section class="control-card" aria-labelledby="planner-title">
+            <p class="step-label">Your session</p>
+            <h2 id="planner-title">What would you like to work on?</h2>
+
+            <form id="planner-form">
+                <label for="level">Experience level</label>
+                <select id="level" name="level">
+                    <option value="beginner">Beginner</option>
+                    <option value="intermediate" selected>Intermediate</option>
+                    <option value="advanced">Advanced</option>
+                </select>
+
+                <label for="duration">Available time</label>
+                <select id="duration" name="duration">
+                    <option value="20">20 minutes</option>
+                    <option value="30" selected>30 minutes</option>
+                    <option value="45">45 minutes</option>
+                    <option value="60">60 minutes</option>
+                </select>
+
+                <fieldset>
+                    <legend>Training focus</legend>
+                    <div class="focus-grid">
+                        <label class="focus-option">
+                            <input type="radio" name="focus" value="technique" checked>
+                            <span><strong>Technique</strong><small>Placement and control</small></span>
+                        </label>
+                        <label class="focus-option">
+                            <input type="radio" name="focus" value="turns">
+                            <span><strong>Turns</strong><small>Balance and spotting</small></span>
+                        </label>
+                        <label class="focus-option">
+                            <input type="radio" name="focus" value="jumps">
+                            <span><strong>Jumps</strong><small>Power and landing</small></span>
+                        </label>
+                        <label class="focus-option">
+                            <input type="radio" name="focus" value="artistry">
+                            <span><strong>Artistry</strong><small>Musicality and expression</small></span>
+                        </label>
+                    </div>
+                </fieldset>
+
+                <button type="submit">Create my routine</button>
+            </form>
+        </section>
+
+        <section class="result-card" aria-live="polite" aria-labelledby="routine-title">
+            <div id="empty-state" class="empty-state">
+                <div class="empty-icon" aria-hidden="true">♪</div>
+                <h2 id="routine-title">Your routine will appear here</h2>
+                <p>Set your preferences and select “Create my routine.”</p>
+            </div>
+            <div id="routine" class="routine" hidden></div>
+        </section>
+    </main>
+
+    <footer>
+        <p>Listen to your body, use safe technique, and train with a qualified instructor when possible.</p>
+    </footer>
+</body>
+</html>

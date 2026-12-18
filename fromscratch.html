@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="An introduction to the strength, artistry, and discipline of ballet">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+    <title>Ballet: Strength in Motion</title>
+    <link rel="stylesheet" href="css/fromscratch.css">
+    <script type="module" src="https://public.tableau.com/javascripts/api/tableau.embedding.3.latest.min.js"></script>
+</head>
+<body id="top">
+    <div class="page-shell">
+        <div class="hero">
+            <nav class="scratch-nav" aria-label="Scratch page navigation">
+                <a href="index.html">Professional Résumé</a>
+                <a href="#about">About Ballet</a>
+                <a href="#video">Watch a Class</a>
+                <a href="#tableau">Explore Data</a>
+                <a href="app.html">Practice Planner</a>
+            </nav>
+            <div class="hero-copy">
+                <p class="eyebrow">Discipline · Expression · Movement</p>
+                <h1>Ballet: Strength in Motion</h1>
+                <p class="hero-intro">
+                    Ballet brings athletic precision and creative expression together. Every movement
+                    is built through deliberate practice, musical awareness, and attention to detail.
+                </p>
+                <a class="jump-link" href="#about">Begin exploring</a>
+            </div>
+        </div>
+
+        <div class="content-card" id="about">
+            <div class="text-block">
+                <p class="section-label">The art form</p>
+                <h2>More than graceful movement</h2>
+                <p>
+                    Ballet asks dancers to make demanding technique appear effortless. The art form
+                    develops coordination, resilience, musicality, and confidence while giving dancers
+                    a powerful way to communicate without words.
+                </p>
+
+                <h3>What ballet develops</h3>
+                <ol class="nested-list">
+                    <li>
+                        Technical foundations
+                        <ul>
+                            <li>Posture and alignment</li>
+                            <li>Turnout and placement</li>
+                            <li>Balance and coordination</li>
+                        </ul>
+                    </li>
+                    <li>
+                        Artistic awareness
+                        <ul>
+                            <li>Musical timing</li>
+                            <li>Expression and storytelling</li>
+                            <li>Connection with an audience</li>
+                        </ul>
+                    </li>
+                    <li>
+                        Personal discipline
+                        <ul>
+                            <li>Consistency</li>
+                            <li>Patience</li>
+                            <li>Attention to detail</li>
+                        </ul>
+                    </li>
+                </ol>
+            </div>
+
+            <div class="image-block">
+                <img src="assets/img/ballet-studio.png" alt="A ballet dancer practicing an arabesque in a sunlit studio">
+                <p class="caption">An original image created for this project.</p>
+            </div>
+        </div>
+
+        <div class="media-section" id="video">
+            <div class="section-heading">
+                <p class="section-label">Inside the studio</p>
+                <h2>Watch a professional ballet class</h2>
+                <p>
+                    This full Royal Ballet morning class shows how dancers combine barre work,
+                    center exercises, musicality, and repetition.
+                </p>
+            </div>
+            <div class="video-frame">
+                <iframe
+                    src="https://www.youtube.com/embed/HNQWyWuvz_U"
+                    title="The Royal Ballet Full Class - World Ballet Day 2014"
+                    referrerpolicy="strict-origin-when-cross-origin"
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                    allowfullscreen>
+                </iframe>
+            </div>
+        </div>
+
+        <div class="data-section" id="tableau">
+            <div class="section-heading">
+                <p class="section-label">Ballet through data</p>
+                <h2>Explore a brief history of ballet</h2>
+                <p>
+                    Use this interactive Tableau visualization to explore ballet premieres across time
+                    and countries, along with some of the art form's most famous works.
+                </p>
+            </div>
+            <div class="tableau-frame">
+                <tableau-viz
+                    id="tableau-viz"
+                    src="https://public.tableau.com/views/ABriefHistoryofBallet/ABriefHistoryofBallet"
+                    toolbar="bottom"
+                    hide-tabs>
+                </tableau-viz>
+            </div>
+        </div>
+
+        <div class="page-footer">
+            <a href="#top">Back to top</a>
+            <span aria-hidden="true">•</span>
+            <a href="index.html">Return to professional résumé</a>
+            <span aria-hidden="true">•</span>
+            <a href="app.html">Build a practice routine</a>
+        </div>
+    </div>
+</body>
+</html>
